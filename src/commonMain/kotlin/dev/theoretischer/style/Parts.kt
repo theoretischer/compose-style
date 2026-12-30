@@ -333,11 +333,13 @@ fun SoftField(
     actions: KeyboardActions = KeyboardActions.Default,
     transformation: VisualTransformation = VisualTransformation.None,
     leading: (@Composable () -> Unit)? = null,
+    trailing: (@Composable () -> Unit)? = null,
 ) = TextField(
     value, onChange, modifier.fillMaxWidth(),
     label = label?.let { { Text(it) } },
     placeholder = { Text(placeholder) },
     leadingIcon = leading,
+    trailingIcon = trailing,
     singleLine = maxLines == 1,
     minLines = lines,
     maxLines = maxLines,
