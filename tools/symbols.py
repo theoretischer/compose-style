@@ -5,7 +5,7 @@ from pathlib import Path
 NAMES = """menu square-pen search book-open calendar-1 calendar-clock settings folder folder-open plus chevron-right
 chevron-down chevron-left mic image arrow-up arrow-down arrow-left square x check copy refresh-cw pencil trash
 ellipsis-vertical server user download external-link file-text play folder-input shield-check smartphone lock
-message-square""".split()
+message-square camera paperclip""".split()
 
 def num(e, k): return float(e.get(k, 0))
 def f(v): return f"{v:g}"
