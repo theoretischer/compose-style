@@ -234,5 +234,167 @@ object Symbols {
         "Paperclip",
         "m16 6-8.414 8.586a2 2 0 0 0 2.829 2.829l8.414-8.586a4 4 0 1 0-5.657-5.657l-8.379 8.551a6 6 0 1 0 8.485 8.485l8.379-8.551",
     )
+    val ArrowRight: ImageVector by symbol(
+        "ArrowRight",
+        "M5 12h14",
+        "m12 5 7 7-7 7",
+    )
+    val PanelLeft: ImageVector by symbol(
+        "PanelLeft",
+        "M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2z",
+        "M9 3v18",
+    )
+    val Send: ImageVector by symbol(
+        "Send",
+        "M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z",
+        "M20.7 3.3 9.34 14.66",
+    )
+    val FolderPlus: ImageVector by symbol(
+        "FolderPlus",
+        "M12 10v6",
+        "M9 13h6",
+        "M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z",
+    )
+    val Quote: ImageVector by symbol(
+        "Quote",
+        "M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z",
+        "M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z",
+    )
+    val FilePlus: ImageVector by symbol(
+        "FilePlus",
+        "M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z",
+        "M14 2v5a1 1 0 0 0 1 1h5",
+        "M9 15h6",
+        "M12 18v-6",
+    )
+    val Bell: ImageVector by symbol(
+        "Bell",
+        "M10.268 21a2 2 0 0 0 3.464 0",
+        "M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326",
+    )
+    val Minus: ImageVector by symbol(
+        "Minus",
+        "M5 12h14",
+    )
+    val Repeat: ImageVector by symbol(
+        "Repeat",
+        "m17 2 4 4-4 4",
+        "M3 11v-1a4 4 0 0 1 4-4h14",
+        "m7 22-4-4 4-4",
+        "M21 13v1a4 4 0 0 1-4 4H3",
+    )
+    val Clock: ImageVector by symbol(
+        "Clock",
+        "M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z",
+        "M12 6v6l4 2",
+    )
+    val ChartLine: ImageVector by symbol(
+        "ChartLine",
+        "M3 3v16a2 2 0 0 0 2 2h16",
+        "m19 9-5 5-4-4-3 3",
+    )
+    val AlarmClock: ImageVector by symbol(
+        "AlarmClock",
+        "M4 13a8 8 0 1 0 16 0a8 8 0 1 0 -16 0z",
+        "M12 9v4l2 2",
+        "M5 3 2 6",
+        "m22 6-3-3",
+        "M6.38 18.7 4 21",
+        "M17.64 18.67 20 21",
+    )
+    val CircleCheck: ImageVector by symbol(
+        "CircleCheck",
+        "M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z",
+        "m16 9-5.5 5.5L8 12",
+    )
+    val CloudOff: ImageVector by symbol(
+        "CloudOff",
+        "M10.94 5.274A7 7 0 0 1 15.71 10h1.79a4.5 4.5 0 0 1 4.222 6.057",
+        "M18.796 18.81A4.5 4.5 0 0 1 17.5 19H9A7 7 0 0 1 5.79 5.78",
+        "m2 2 20 20",
+    )
+    val Bold: ImageVector by symbol(
+        "Bold",
+        "M6 12h9a4 4 0 0 1 0 8H7a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h7a4 4 0 0 1 0 8",
+    )
+    val Italic: ImageVector by symbol(
+        "Italic",
+        "M19 4L10 4",
+        "M14 20L5 20",
+        "M15 4L9 20",
+    )
+    val List: ImageVector by symbol(
+        "List",
+        "M3 5h.01",
+        "M3 12h.01",
+        "M3 19h.01",
+        "M8 5h13",
+        "M8 12h13",
+        "M8 19h13",
+    )
+    val ListOrdered: ImageVector by symbol(
+        "ListOrdered",
+        "M11 5h10",
+        "M11 12h10",
+        "M11 19h10",
+        "M4 4h1v5",
+        "M4 9h2",
+        "M6.5 20H3.4c0-1 2.6-1.925 2.6-3.5a1.5 1.5 0 0 0-2.6-1.02",
+    )
+    val Underline: ImageVector by symbol(
+        "Underline",
+        "M6 4v6a6 6 0 0 0 12 0V4",
+        "M4 20L20 20",
+    )
+    val History: ImageVector by symbol(
+        "History",
+        "M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8",
+        "M3 3v5h5",
+        "M12 7v5l4 2",
+    )
+    val Link: ImageVector by symbol(
+        "Link",
+        "m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13",
+        "m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11",
+        "m9 15 6-6",
+    )
+    val Circle: ImageVector by symbol(
+        "Circle",
+        "M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z",
+    )
+    val Save: ImageVector by symbol(
+        "Save",
+        "M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z",
+        "M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7",
+        "M7 3v4a1 1 0 0 0 1 1h7",
+    )
+    val Upload: ImageVector by symbol(
+        "Upload",
+        "M12 3v12",
+        "m17 8-5-5-5 5",
+        "M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4",
+    )
+    val KeyRound: ImageVector by symbol(
+        "KeyRound",
+        "M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z",
+        "M16 7.5a0.5 0.5 0 1 0 1 0a0.5 0.5 0 1 0 -1 0z",
+    )
+    val LogOut: ImageVector by symbol(
+        "LogOut",
+        "m16 17 5-5-5-5",
+        "M21 12H9",
+        "M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4",
+    )
+    val NotebookText: ImageVector by symbol(
+        "NotebookText",
+        "M2 6h4",
+        "M2 10h4",
+        "M2 14h4",
+        "M2 18h4",
+        "M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-16a2 2 0 0 1 2 -2z",
+        "M9.5 8h5",
+        "M9.5 12H16",
+        "M9.5 16H14",
+    )
     val Stop: ImageVector by symbol("Stop", "M8 7h8a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-8a1 1 0 0 1 -1 -1v-8a1 1 0 0 1 1 -1z", filled = true)
 }
